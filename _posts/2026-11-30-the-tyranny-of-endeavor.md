@@ -8,7 +8,7 @@ In a widely discussed interview on AI and creativity, music producer Rick Rubin 
 
 Coming from Rubin, this isn’t tech-utopian hype—it is the literal summary of his life’s work. He doesn’t play an instrument, read sheet music, or operate a mixing board. His entire craft rests on discernment, framing, and taste: knowing which frequency belongs in the room and having the nerve to strip away everything else. When he says the creativity is in the prompt, he is pointing to the ability to envision a form before it exists and recognize its truth the moment it arrives.
 
-Yet whenever AI enters the conversation, most people recoil from this idea. They struggle to separate **execution** from **creative value**. Instead of engaging with the work itself, they retreat into a moral accounting of the artist’s endeavor.
+Yet whenever AI enters the conversation, most people recoil from this idea. They struggle to separate **execution** from **vision**. Instead of engaging with the work itself, they retreat into a moral accounting of the artist’s endeavor.
 
 #### The Subconscious Paradox
 
