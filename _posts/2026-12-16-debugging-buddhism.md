@@ -58,4 +58,28 @@ When an event walks through that door (seeing a face, hearing an insult, feeling
 
 * **The Door Opens (No *Kamma* Yet):** Awareness makes contact (*phassa*) and registers the feeling-tone (*vedanā*). Nothing karmic has happened at this boundary. Even an awakened being (*Arahant*) keeps all six sense doors open and registers physical pain until death.
 * **The Ego Reacts (*Kamma* Is Born):** One microsecond after registration, if the illusion of "me" stands behind the door and grabs the event with craving (*taṇhā*), aversion (*dosa*), or ignorance (*moha*), it fires **volition (*cetanā*)**. That ego-reaction is what stamps a karmic imprint onto the mindstream.
-* **Registration Without Ego (Zero Karmic Trace):** When awareness registers an event with clear insight (*paññā*) and no sense of self to
+* **Registration Without Ego (Zero Karmic Trace):** When awareness registers an event with clear insight (*paññā*) and no sense of self to take the bait, the event passes straight through like wind through an open window. Action becomes pure functional responsiveness (*kiriya*) with zero *kamma*.
+
+Liberation is not about bricking up the doors or shutting off consciousness; it is about keeping the doors wide open while realizing nobody is home to react.
+
+#### Why Harm Is "Bad": Your Awakening vs. Another's Suffering
+
+Forced to a strict binary inside Buddhist mechanics, harming others is bad primarily because **it keeps you far from enlightenment**, not because of an ontological "evil" or cosmic moral ledger.
+
+* **Internal causality comes first:** In the Abhidhamma, an act is unskillful (*akusala*) because of the greed, aversion, or delusion it activates in your own mindstream. Accidental harm with zero intention creates no *kamma*; failed harm driven by hatred still creates unskillful *kamma*.
+* **Suffering as the default and the litmus test:** Suffering (*dukkha*) is already built into unawakened *saṃsāra*. Yet because non-self (*anattā*) means the boundary between "self" and "other" is a cognitive illusion, treating another being as an isolated target to harm reinforces the exact ego-blindness that blocks awakening.
+
+#### The Paradox of Spiritual Greed
+
+What happens when a monk sees the Buddha, feels intense desire for enlightenment, and sits down to meditate to get it?
+
+Because that meditation is fueled by subtle craving ("I want enlightenment for myself"), it still generates **wholesome mundane *kamma* (*lokiya-kusala*)**, not immediate liberation. Buddhism treats wholesome aspiration (*chanda*) as a scaffold: you use effort and meditation to sharpen the mind, until insight sees through the illusion of the "self" who was trying to attain something. At that threshold, both the craving and the karmic engine drop away together.
+
+#### Zen Detours: Ordinary Mind, Effortless Action, and No Golden Calf
+
+If Abhidhamma maps the wiring, Zen/Chan pushes straight through the walls of the room to expose how easily practice turns into a new performance:
+
+* **Ordinary Mind Is the Way (Mazu):** Zen strips away dramatic mystical states and points back to uncontrived everyday functioning: walking when hungry, sleeping when tired, without decorating the moment with specialness or spiritual pride.
+* **Chopping Wood, Carrying Water:** Enlightenment is not a backstage VIP lounge you unlock after years of suffering; it is what remains when you stop adding extra anxiety and self-consciousness onto ordinary tasks.
+* **Polishing a Tile Cannot Make a Mirror (Huairang):** Trying to grind a brick into a mirror by sheer force is the Zen critique of mechanical, goal-obsessed striving. You cannot bully your way into awakening by turning meditation into another grind.
+* **Drop the Idea of "Buddha":** When "enlightenment" becomes a prize or a measurement stick, it becomes another object of attachment. In Zen terms, if a concept of the Buddha blocks your direct seeing, kill the concept and keep walking.
