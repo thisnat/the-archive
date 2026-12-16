@@ -72,6 +72,6 @@ On social media, language rarely functions as genuine inquiry. It functions as s
 
 Radical queer theorists have long warned against trading genuine liberation for shallow representation. Queer theory set out to tear down the prison of rigid categorization; mainstream internet activism often settles for redecorating the cells and asking the warden for official recognition. Demanding inclusion in an existing category without questioning the power structures behind that category ultimately validates the very system of classification it claims to oppose.
 
-### Conclusion
+#### Conclusion
 
 When a complex philosophical critique is reduced to a reflex, nothing is actually dismantled. Repeating a radical slogan while remaining trapped inside a biological worldview does not challenge the status quo; it merely puts a progressive coat of paint over it. Until the conversation moves past viral virtue signaling and returns to questioning how and why we use categories as tools in the first place, the monopoly of biological essentialism will remain untouched.
