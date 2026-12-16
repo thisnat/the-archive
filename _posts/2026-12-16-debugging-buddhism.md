@@ -31,6 +31,18 @@ In the Abhidhamma, an intentional act without an underlying psychological root i
 
 Cold, mechanical harm is not emotional mastery; it is pure **delusion (*moha*)** paired with neutral feeling. Awakening sharpens perceptual clarity (*paññā*) and dissolves the boundary between self and other. Inflicting harm proves the mind is anesthetized by ego-insulation, mistaking numbness for peace.
 
+#### Why Harm Is "Bad": Suffering vs. Distance from Awakening
+
+If we strip away sentimentality and force a strict binary choice inside Buddhist mechanics, why is harming someone classified as bad (*akusala*)? Is it because the other person suffers, or because it pushes you far from enlightenment?
+
+In strict Buddhist mechanics, **it is bad because it keeps you far from enlightenment.**
+
+1. **Suffering is the default baseline of *saṃsāra*:** Unawakened beings are already subject to constant *dukkha* through birth, aging, illness, and impermanence. External pain inflicted on another person is neither necessary nor sufficient to define *akusala-kamma*.
+2. **Accidental harm generates zero *kamma*:** If you accidentally trip and injure someone without intention (*cetanā*), they still experience immense physical pain, yet no unskillful *kamma* is created in your mindstream.
+3. **Failed harm is maximally unskillful:** If you attempt to murder someone out of hatred and fail completely, causing them zero pain, your mind has still generated lethal aversion (*dosa*), pushing you far from awakening.
+
+The sole diagnostic criterion in the Abhidhamma is internal: what the act requires your own mindstream to generate. Because harming another being requires activating greed, aversion, or delusion, it thickens the illusion of a separate self and directly reverses the process of liberation.
+
 #### Cyborgs, AI, and the Split of Agency
 
 Projecting Buddhist ontology onto a cyberpunk future clarifies where moral causality (*kamma*) actually lives:
@@ -62,12 +74,16 @@ When an event walks through that door (seeing a face, hearing an insult, feeling
 
 Liberation is not about bricking up the doors or shutting off consciousness; it is about keeping the doors wide open while realizing nobody is home to react.
 
-#### Why Harm Is "Bad": Your Awakening vs. Another's Suffering
+#### Everyday Object Tests: The Black Shoe and the Steak
 
-Forced to a strict binary inside Buddhist mechanics, harming others is bad primarily because **it keeps you far from enlightenment**, not because of an ontological "evil" or cosmic moral ledger.
+Tracing this exact mechanism through everyday sensory encounters shows where *kamma* actually switches on or stays off:
 
-* **Internal causality comes first:** In the Abhidhamma, an act is unskillful (*akusala*) because of the greed, aversion, or delusion it activates in your own mindstream. Accidental harm with zero intention creates no *kamma*; failed harm driven by hatred still creates unskillful *kamma*.
-* **Suffering as the default and the litmus test:** Suffering (*dukkha*) is already built into unawakened *saṃsāra*. Yet because non-self (*anattā*) means the boundary between "self" and "other" is a cognitive illusion, treating another being as an isolated target to harm reinforces the exact ego-blindness that blocks awakening.
+* **The Black Leather Shoe (Registration vs. Appropriation):**
+  * *Kamma path:* You see the shoe, feeling-tone registers, and the ego reacts with "I want this" (greed / *lobha*). Volition fires and stamps a karmic imprint.
+  * *Non-kamma path:* You see the shoe and awareness simply registers the image plainly: "This is a black shoe made from leather." As long as no subtle craving, status-seeking, or aversion slips in behind the label, the karmic switch stays off.
+* **The Steak (Sensory Craving vs. Biological Fuel):**
+  * *Craving-driven eating:* Seeing a steak and thinking "I need that rich dopamine hit right now" generates light unskillful *kamma* rooted in sensory greed (*kāma-taṇhā*). (Note: under the *Jīvaka Sutta* rule, buying and eating food that was not specifically killed on your personal order does not transfer the killer's *kamma* of slaughter; your only karmic transaction happens inside your own mind at the table.)
+  * *Functional maintenance (Kiriya):* An *Arahant* still feels physical hunger because hunger is a biological signal of the body (*rūpa*). Seeing a steak, recognizing that the body needs protein and energy, and eating it without emotional attachment generates **zero craving-kamma**. It is simply putting fuel into a vehicle so it does not stall.
 
 #### The Paradox of Spiritual Greed
 
@@ -75,11 +91,20 @@ What happens when a monk sees the Buddha, feels intense desire for enlightenment
 
 Because that meditation is fueled by subtle craving ("I want enlightenment for myself"), it still generates **wholesome mundane *kamma* (*lokiya-kusala*)**, not immediate liberation. Buddhism treats wholesome aspiration (*chanda*) as a scaffold: you use effort and meditation to sharpen the mind, until insight sees through the illusion of the "self" who was trying to attain something. At that threshold, both the craving and the karmic engine drop away together.
 
-#### Zen Detours: Ordinary Mind, Effortless Action, and No Golden Calf
+#### Iron Chains, Gold Chains, and the Elimination of All Kamma
 
-If Abhidhamma maps the wiring, Zen/Chan pushes straight through the walls of the room to expose how easily practice turns into a new performance:
+In the Pali Canon (*Aṅguttara Nikāya* 4.232), the Buddha divides *kamma* into four distinct classes: dark *kamma* (harm and delusion), bright *kamma* (generosity and meditative bliss), mixed *kamma* (ordinary human life), and **neither dark nor bright *kamma* that leads to the destruction of all *kamma***.
 
-* **Ordinary Mind Is the Way (Mazu):** Zen strips away dramatic mystical states and points back to uncontrived everyday functioning: walking when hungry, sleeping when tired, without decorating the moment with specialness or spiritual pride.
-* **Chopping Wood, Carrying Water:** Enlightenment is not a backstage VIP lounge you unlock after years of suffering; it is what remains when you stop adding extra anxiety and self-consciousness onto ordinary tasks.
-* **Polishing a Tile Cannot Make a Mirror (Huairang):** Trying to grind a brick into a mirror by sheer force is the Zen critique of mechanical, goal-obsessed striving. You cannot bully your way into awakening by turning meditation into another grind.
-* **Drop the Idea of "Buddha":** When "enlightenment" becomes a prize or a measurement stick, it becomes another object of attachment. In Zen terms, if a concept of the Buddha blocks your direct seeing, kill the concept and keep walking.
+* **Iron Chains vs. Gold Chains:** Bad *kamma* is an iron chain, while good *kamma* is a gold chain. Both keep you bound inside *saṃsāra*. Hoarding merit or good deeds for personal reward is still conditioned (*saṅkhata*) and finite; even celestial bliss eventually runs out of fuel.
+* **The Raft Parable (MN 22):** Good *kamma* is a raft built to cross a dangerous river of chaotic delusion. You need the raft to cross, but once you reach the far shore of awakening, carrying the raft on your head is absurdity.
+* **Pure Functional Action (Kiriya):** After awakening, an *Arahant* continues to speak, walk, and teach, yet none of those actions produce *kamma*. Without ego-clinging behind the movement, action becomes *kiriya* (pure responsiveness), leaving zero trace like drawing a line on water.
+
+Collecting good *kamma* is only resource management inside the game. Eliminating all *kamma* is exiting the game entirely.
+
+#### The Zen Cut: No Mirror, No Dust
+
+Later Chan and Zen thinkers pushed this non-reactive logic to its sharpest extreme, stripping away even the subtle dualism of "a mind watching the sense doors":
+
+* **Huineng's Radical Non-Duality:** When Shenxiu compared the mind to a bright mirror that must be wiped clean of dust every day (a gradualist view of accumulating good *kamma*), Huineng countered that *"fundamentally there is not a single thing; where could dust alight?"* If there is no solid self-entity standing behind awareness, there is nothing for *kamma* to stick to.
+* **Linji's Iconoclasm:** Linji Yixuan warned practitioners that turning "the Buddha" or "enlightenment" into an external prize to chase is just another form of delusion. To drop all *kamma*, you have to drop even the spiritual ambition of becoming an awakened person.
+* **Dōgen's *Shikantaza* ("Just Sitting"):** Dōgen resolved the paradox of spiritual greed by declaring that practice is not a tool used to manufacture enlightenment in the future. Sitting without goal, expectation, or self-calculation is already the direct expression of non-craving itself.
