@@ -40,9 +40,11 @@ Your intuition knows the difference in less than a second. You can tell instantl
 
 #### The Tyranny of Endeavor
 
-To be fair, value in art is subjective and plural. There are works where struggle *is* the medium: a rough-hewn sculpture fighting the grain of marble, a physically punishing performance piece, or an analog recording warped by tape friction. In those cases, the resistance between human limits and material reality is part of what moves us.
+To be fair, value in art is subjective and plural. There are works where struggle *appears* to be the medium: a rough-hewn sculpture fighting the grain of marble, a physically punishing performance piece, or an analog recording warped by tape friction.
 
-The problem begins when one valid source of meaning is weaponized into a universal law. This is the **tyranny of endeavor**—the insistence that every piece of art must carry a receipt of toil to be legitimate.
+Yet even here, the value does not come from pure effort—it comes from a **vision of effort**. Raw effort on its own is just calories burned, indistinguishable from digging a ditch and filling it back in. Effort only enters the realm of art when friction, endurance, or physical resistance is deliberately chosen and framed as an aesthetic symbol. When Michelangelo leaves figures half-trapped in uncarved marble, the visible struggle is not a receipt for his wages—it is a metaphysical vision of spirit fighting to break free from matter. Even when toil is the material, vision still rules as sovereign.
+
+The problem begins when raw endeavor is weaponized into a universal law. This is the **tyranny of endeavor**—the insistence that every piece of art must carry a receipt of toil to be legitimate.
 
 Imposing effort as a mandatory baseline is a category error. It is like judging a lightning strike by how many hours it spent gathering clouds, or docking points from a sprinter because the race ended too quickly. Worse, it functions as an alibi for people who don't trust their own eye. If a work comes stamped with visible suffering and time, the viewer feels safe praising it without ever having to risk an independent aesthetic judgment.
 
@@ -70,4 +72,4 @@ Today, we watch midwit artists cling to "human-made" badges and bureaucratic cre
 
 Every new medium goes through this exact phase. Photography was mocked as a soulless mechanical trick by academic painters—until masters stepped forward and revealed a haunting intimacy that paint could never touch.
 
-The same reckoning is coming for AI. It will only take one sovereign visionary—a great creator with overwhelming inner intensity—to seize this medium and give birth to a genuinely new form of art. When that work arrives, every theoretical manifesto against AI will collapse overnight. Supreme beauty does not win arguments; it makes the people arguing look ridiculous, bringing the critics to their knees because their nervous systems will betray their ideology before they can even form a sentence.
+The same reckoning is coming for AI. It will only take one **sovereign visionary**—a great creator with overwhelming inner intensity—to seize this medium and give birth to a genuinely new form of art. When that work arrives, every theoretical manifesto against AI will collapse overnight. Supreme beauty does not win arguments; it makes the people arguing look ridiculous, bringing the critics to their knees because their nervous systems will betray their ideology before they can even form a sentence.
