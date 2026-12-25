@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "The Dirty Aristocra"
+title:  "The Dirty Aristocrat"
 date:   2026-12-25
 ---
 
